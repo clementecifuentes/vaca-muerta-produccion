@@ -9,20 +9,19 @@ no convencionales, descargados de forma reproducible vía API.
 
 ---
 
-## Hallazgos principales
+## Qué encontré
 
-- La producción de petróleo alcanzó **29,1 millones de m³ en 2025**, casi 6 veces
-  el nivel de 2019 — Vaca Muerta pasó de proyecto piloto a motor del sector
-  energético argentino.
-- **2.694 pozos** registraron producción efectiva en 2025, con la actividad
-  acelerándose año a año desde 2020.
-- **YPF lidera con amplia ventaja** (15,7 M m³ de petróleo en 2025, casi 4 veces
-  su seguidor Vista Energy), pero el top 10 muestra un ecosistema competitivo de
+- La producción de petróleo llegó a 29,1 millones de m³ en 2025, casi 6 veces
+  lo que se producía en 2019. Vaca Muerta dejó de ser una promesa hace rato.
+- En 2025 hubo 2.694 pozos con producción efectiva, y el ritmo de actividad
+  viene acelerando año a año desde 2020.
+- YPF produce casi 4 veces más petróleo que Vista Energy, su seguidor inmediato
+  (15,7 M m³ en 2025). Aun así, el top 10 muestra bastante competencia entre
   operadoras locales e internacionales.
-- La **curva tipo** confirma el comportamiento clásico del shale: pico de
-  producción en los primeros 2-3 meses y declinación de ~60% en el primer año.
-  Las cohortes recientes muestran picos iniciales más altos — reflejo de mejoras
-  en completación y ramas laterales más largas.
+- La curva tipo se comporta como se espera en un pozo shale: pico de producción
+  en los primeros 2-3 meses y una caída de ~60% en el primer año. Lo interesante
+  es que las cohortes más nuevas arrancan con picos más altos, señal de mejoras
+  en la completación y ramas laterales más largas.
 
 ## Visualizaciones
 
