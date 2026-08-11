@@ -168,8 +168,11 @@ def fig_curvas_tipo(df: pd.DataFrame) -> None:
     oil["mes_en_prod"] = oil["periodo"] - oil["inicio"]
     oil["anio_inicio"] = ((oil["inicio"] - 1) // 12)
 
-    # Caudal medio diario aproximado (30.4 días por mes)
-    oil["caudal"] = oil["prod_pet"] / 30.4
+    # Caudal diario sobre los días que el pozo realmente fluyó (TEF).
+    # Usar 30,4 días fijos subestima un 60% el primer mes, porque los pozos
+    # arrancan a mitad de mes (TEF medio de 15,9 días contra 29,2 en el mes 6).
+    dias = oil["tef"].where(oil["tef"] > 0, 30.4)
+    oil["caudal"] = oil["prod_pet"] / dias
 
     cohortes = [2019, 2021, 2023]
     colores = [AQUA, ORANGE, BLUE]

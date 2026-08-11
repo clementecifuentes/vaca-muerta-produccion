@@ -22,6 +22,9 @@ no convencionales, descargados de forma reproducible vía API.
   en los primeros 2-3 meses y una caída de ~60% en el primer año. Lo interesante
   es que las cohortes más nuevas arrancan con picos más altos, señal de mejoras
   en la completación y ramas laterales más largas.
+- El caudal está calculado sobre los días que el pozo efectivamente fluyó, no
+  sobre el mes completo. Suena a detalle, pero cambia el primer mes de la curva
+  en un 60% (ver notas metodológicas).
 
 ## Visualizaciones
 
@@ -69,10 +72,14 @@ python src/analisis.py
 ## Notas metodológicas
 
 - Los totales anuales excluyen el año en curso (datos parciales).
-- La curva tipo promedia el caudal diario aproximado (`prod_pet / 30,4`) de pozos
-  petrolíferos, alineados por meses desde su primer mes con producción.
-- `tef` (tiempo efectivo de flujo) está disponible en el dataset para refinar el
-  caudal por días reales de operación — extensión pendiente.
+- La curva tipo promedia el caudal diario de pozos petrolíferos, alineados por
+  meses desde su primer mes con producción.
+- El caudal se calcula sobre el **TEF** (tiempo efectivo de flujo), que indica
+  cuántos días del mes el pozo realmente produjo, y no sobre los 30,4 días del
+  mes. La diferencia es decisiva en el primer mes: los pozos arrancan a mitad de
+  mes (TEF medio de 15,9 días contra 29,2 en el mes 6), así que dividir por el
+  mes completo subestimaba el caudal inicial un 60% y generaba un "arranque
+  suave" que no era real. Del mes 1 en adelante la corrección es del 2 al 7%.
 
 ---
 
