@@ -10,6 +10,12 @@ Uso:
     python src/descargar_datos.py --completo # incluye todas las columnas
 """
 
+import sys
+
+# La consola de Windows usa cp1252 y rompe con acentos y flechas
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
 import argparse
 import csv
 import json
