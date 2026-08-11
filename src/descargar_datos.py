@@ -15,6 +15,7 @@ import csv
 import json
 import sys
 import time
+from pathlib import Path
 
 import requests
 
@@ -34,6 +35,8 @@ CAMPOS = [
 
 
 def descargar(salida: str, todos_los_campos: bool = False) -> None:
+    Path(salida).parent.mkdir(parents=True, exist_ok=True)
+
     offset, total, filas = 0, None, 0
     params_base = {
         "resource_id": RESOURCE_ID,
