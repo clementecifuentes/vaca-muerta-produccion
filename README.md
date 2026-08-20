@@ -52,18 +52,18 @@ mensualmente, filtrados por formación `vaca muerta` (recurso no convencional).
 pip install -r requirements.txt
 
 # 1. Descargar los datos (≈213 mil filas, ~40 MB)
-python src/descargar_datos.py
+python src/download_data.py
 
 # 2. Generar las figuras
-python src/analisis.py
+python src/analysis.py
 ```
 
 ## Estructura
 
 ```
 ├── src/
-│   ├── descargar_datos.py   # descarga reproducible vía API CKAN (paginada, con reintentos)
-│   └── analisis.py          # limpieza, agregaciones y visualizaciones
+│   ├── download_data.py       # descarga reproducible vía API CKAN (paginada, con reintentos)
+│   └── analysis.py            # limpieza, agregaciones y visualizaciones
 ├── figures/                 # gráficos generados (PNG)
 ├── data/                    # datos crudos (no versionados)
 └── requirements.txt
