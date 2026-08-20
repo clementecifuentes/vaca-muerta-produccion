@@ -8,6 +8,8 @@ Usage:
     python src/analysis.py
 """
 
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mticker
 import pandas as pd
@@ -216,6 +218,7 @@ def plot_type_curves(df: pd.DataFrame) -> None:
 
 
 def main() -> None:
+    Path("figures").mkdir(exist_ok=True)
     df = load_data()
     last_year = last_complete_year(df)
 
